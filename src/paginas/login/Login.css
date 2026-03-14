@@ -1,0 +1,16 @@
+.textos1 {
+  font-weight: bold !important;
+}
+
+.imagem {
+  background-image: url("https://s2-valor.glbimg.com/kDdIh6zXhbsNh5VT6luN9rPTKpI=/0x0:1024x1024/888x0/smart/filters:strip_icc%28%29/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/j/g/jCDR5dQnGXiIE71dcDIA/4b0a9f5c-493e-46dd-86b3-17603c4bf75a.jpg");
+  background-repeat: no-repeat;
+  width: 100vh;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+
+.text-decorator-none {
+  text-decoration: none;
+}
