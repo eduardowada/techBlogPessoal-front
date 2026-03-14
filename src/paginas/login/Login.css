@@ -2,8 +2,33 @@
   font-weight: bold !important;
 }
 
+.fundoAzul {
+  background-color: #e6eefb;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.fundoAzul::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("https://phoenixnap.com/glossary/wp-content/uploads/2022/07/what-is-technology-network.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.68;
+}
+
+.fundoAzul > * {
+  position: relative;
+  z-index: 1;
+}
+
 .imagem {
-  background-image: url("https://s2-valor.glbimg.com/kDdIh6zXhbsNh5VT6luN9rPTKpI=/0x0:1024x1024/888x0/smart/filters:strip_icc%28%29/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/j/g/jCDR5dQnGXiIE71dcDIA/4b0a9f5c-493e-46dd-86b3-17603c4bf75a.jpg");
+  background-image: url("https://tribunademinas.com.br/wp-content/webp-express/webp-images/uploads/2020/02/post-3.jpg.webp");
   background-repeat: no-repeat;
   width: 100vh;
   min-height: 100vh;

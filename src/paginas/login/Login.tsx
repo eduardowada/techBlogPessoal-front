@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/exhaustive-deps */
 import React, { useState, useEffect, ChangeEvent } from 'react';
 import { Grid, Typography, TextField, Button } from '@material-ui/core';
 import {Box} from '@mui/material';
@@ -31,6 +32,7 @@ function Login() {
         }
 
             useEffect(()=>{
+                // eslint-disable-next-line eqeqeq
                 if(token != ''){
                     dispatch(addToken(token));
                     navigate('/home')

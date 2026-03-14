@@ -1,3 +1,11 @@
-.titulo{
-    font-weight: bold;
- }
+.titulo {
+  font-weight: bold;
+}
+
+.tabAppBar {
+  background-color: #1f7c7f !important;
+}
+
+.tabLabelLaranja {
+  color: rgb(255, 132, 0) !important;
+}

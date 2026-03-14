@@ -1,8 +1,16 @@
-.cursor{
-    cursor: pointer;
-    color: white;
+.cursor {
+  cursor: pointer;
+  color: white;
 }
 
-.text-decorator-none{
-    text-decoration: none;
+.navbarAppBar {
+  background-color: #1f7c7f !important;
+}
+
+.brandLaranja {
+  color: rgb(255, 132, 0);
+}
+
+.text-decorator-none {
+  text-decoration: none;
 }
